@@ -2,13 +2,13 @@ from pydantic import BaseModel, Field, model_validator
 
 
 class Cargo(BaseModel):
-    id: str = Field(..., example="C1")
-    volume: float = Field(..., gt=0, example=1234)
+    id: str = Field(..., examples=["C1"])
+    volume: float = Field(..., gt=0, examples=[1234])
 
 
 class Tank(BaseModel):
-    id: str = Field(..., example="T1")
-    capacity: float = Field(..., gt=0, example=1234)
+    id: str = Field(..., examples=["T1"])
+    capacity: float = Field(..., gt=0, examples=[1234])
 
 
 class InputPayload(BaseModel):
